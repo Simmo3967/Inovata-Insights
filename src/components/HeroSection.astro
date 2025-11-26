@@ -1,0 +1,41 @@
+---
+// src/components/HeroSection.astro
+---
+
+<section class="relative h-screen w-full overflow-hidden bg-gray-900">
+  
+  <div class="absolute inset-0">
+    <img 
+      src="/images/hero-split.png" 
+      alt="Split view of a traditional Spaza shop and its digital twin with data analytics lines." 
+      class="h-full w-full object-cover opacity-90"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-[#0a3d2e]/95 via-[#0066cc]/60 to-[#0a3d2e]/30"></div>
+  </div>
+
+  <div class="relative z-10 flex h-full flex-col justify-center px-6 text-center text-white md:px-12 lg:justify-end lg:pb-32 lg:text-left">
+    <div class="mx-auto max-w-5xl lg:mx-0">
+      
+      <h1 class="mb-6 font-extrabold leading-tight tracking-tight">
+        <span class="block text-4xl md:text-6xl lg:text-7xl">Growth & Regeneration</span>
+        <span class="block text-4xl md:text-6xl lg:text-7xl">in a <span class="text-[#d97742]">Box</span>.</span>
+      </h1>
+      
+      <p class="mb-12 max-w-2xl text-lg font-medium text-gray-100 md:text-xl lg:text-2xl">
+        Empowering micro-retailers into intelligent, financially resilient nodes in a fairer supply network. We build velocity into the last mile.
+      </p>
+      
+      <div class="flex flex-col space-y-4 sm:flex-row sm:space-x-6 sm:space-y-0 lg:justify-start">
+        
+        <a href="#mission" class="group relative inline-flex items-center justify-center overflow-hidden rounded-lg bg-[#d97742] px-8 py-4 text-lg font-bold text-white transition-transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-orange-300">
+          <span class="relative">Explore Our Mission</span>
+        </a>
+        
+        <a href="#contact" class="inline-flex items-center justify-center rounded-lg border-2 border-white bg-transparent px-8 py-4 text-lg font-bold text-white transition hover:bg-white/10 focus:outline-none focus:ring-4 focus:ring-white/50">
+          Partner with Us
+        </a>
+        
+      </div>
+    </div>
+  </div>
+</section>
